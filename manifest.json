@@ -1,0 +1,19 @@
+{
+  "name": "Трекер привычек",
+  "short_name": "Привычки",
+  "description": "Трекер привычек с серией, этапами 3-3-2, дневником и живыми часами",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2a1934",
+  "theme_color": "#2b1b36",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

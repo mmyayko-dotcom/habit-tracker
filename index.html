@@ -1113,6 +1113,8 @@
       .date-chip .val { font-size: 11px; }
     }
   </style>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
 </head>
 <body>
 
@@ -2689,5 +2691,6 @@
       renderAll();
     })();
   </script>
+  <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("./sw.js");}</script>
 </body>
 </html>
