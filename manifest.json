@@ -1,19 +1,20 @@
 {
+  "id": "./",
   "name": "Трекер привычек",
   "short_name": "Привычки",
   "description": "Трекер привычек с серией, этапами 3-3-2, дневником и живыми часами",
+  "lang": "ru",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
+  "categories": ["lifestyle", "productivity", "health"],
   "background_color": "#2a1934",
   "theme_color": "#2b1b36",
   "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
   ]
 }
